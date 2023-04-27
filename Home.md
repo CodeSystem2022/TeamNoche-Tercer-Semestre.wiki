@@ -1,0 +1,4 @@
+0. Nota Aclaratoria
+ 
+Esta nota tiene como objetivo aclarar que el proyecto que se llevará a cabo este año es una continuación del proyecto iniciado el año pasado correspondiente a la "Programación 2022", a la cual se trabajó en la ejercitación de distintos lenguajes de programa y la utilización de git.
+Para este nuevo cuatrimestre, se decidió agregar la ejercitación de la metodología de trabajo agile para brindar a nuestro grupo la posibilidad de realizar distintos roles no solo de desarrollador, lo cual conlleve a una mejora en nuestra experiencia y aumente nuestra eficiencia al entender como se maneja cada uno de los roles de la metodología aplicándolos de manera practica y con la implementación de sprints y milestones, como asimismo issues a nuestro proyecto de aprendizaje.
